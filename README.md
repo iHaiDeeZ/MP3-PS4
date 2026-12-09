@@ -114,9 +114,9 @@ Together they make version **0.0.6.6** of the game: disc 1's `default.xex` with 
 `6370fad01ff3820641888ab71918e52c11917922`. The code generator's configuration (`codegen/`) is made for these files;
 other versions aren't supported.
 
-> **Note:** the build also needs **ps4-kit** in `~/ps4-kit`, the shared PS4 base of these ports (toolchain setup,
-> runtime, Mesa RADV for the PS4, VideoOut swapchain, packaging). This release was built with ps4-kit `1e19f28`;
-> ps4-kit isn't published yet.
+> **Note:** the build also needs **[ps4-kit](https://github.com/iHaiDeeZ/ps4-kit)** in `~/ps4-kit`, the shared PS4 base of these ports (toolchain
+> setup, runtime, Mesa RADV for the PS4, VideoOut swapchain, packaging). This release was built with ps4-kit
+> [`20e1669`](https://github.com/iHaiDeeZ/ps4-kit/commit/20e1669).
 
 ### Building the package
 
